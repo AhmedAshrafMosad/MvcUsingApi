@@ -1,0 +1,547 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30694B-32EE-4328-8E23-A10E5459D532}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0F30694B-32EE-4328-8E23-A10E5459D532}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\services\\taskapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\services\\taskapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30694B-32EE-4328-8E23-A10E5459D532}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0F30694B-32EE-4328-8E23-A10E5459D532}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\views\\tasks\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\views\\tasks\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\views\\tasks\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\views\\tasks\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\views\\tasks\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\views\\tasks\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\views\\tasks\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\views\\tasks\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\views\\tasks\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\views\\tasks\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\services\\itaskapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\services\\itaskapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.web\\taskmanagementsystem.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D3DD4284-785A-4692-8754-C6B4E73AEDE3}|TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj|solutionrelative:taskmanagementsystem.web\\taskmanagementsystem.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30694B-32EE-4328-8E23-A10E5459D532}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30694B-32EE-4328-8E23-A10E5459D532}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42368635-CB00-46FD-927B-5C3E036825DA}|TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.infrastructure\\data\\migrations\\20251107163725_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42368635-CB00-46FD-927B-5C3E036825DA}|TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj|solutionrelative:taskmanagementsystem.infrastructure\\data\\migrations\\20251107163725_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CD859F7-D92F-48DE-B345-4CAE15815A92}|TaskManagementSystem.Service\\TaskManagementSystem.Service.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.service\\taskmanagementsystem.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2CD859F7-D92F-48DE-B345-4CAE15815A92}|TaskManagementSystem.Service\\TaskManagementSystem.Service.csproj|solutionrelative:taskmanagementsystem.service\\taskmanagementsystem.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42368635-CB00-46FD-927B-5C3E036825DA}|TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.infrastructure\\taskmanagementsystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{42368635-CB00-46FD-927B-5C3E036825DA}|TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj|solutionrelative:taskmanagementsystem.infrastructure\\taskmanagementsystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CD859F7-D92F-48DE-B345-4CAE15815A92}|TaskManagementSystem.Service\\TaskManagementSystem.Service.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.service\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CD859F7-D92F-48DE-B345-4CAE15815A92}|TaskManagementSystem.Service\\TaskManagementSystem.Service.csproj|solutionrelative:taskmanagementsystem.service\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E799A6FE-735A-41CC-A74B-BDDC9BAA5B03}|TaskManagementSystem.Tests\\TaskManagementSystem.Tests.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.tests\\repositories\\taskrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E799A6FE-735A-41CC-A74B-BDDC9BAA5B03}|TaskManagementSystem.Tests\\TaskManagementSystem.Tests.csproj|solutionrelative:taskmanagementsystem.tests\\repositories\\taskrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F30694B-32EE-4328-8E23-A10E5459D532}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F30694B-32EE-4328-8E23-A10E5459D532}|TaskManagementSystem.API\\TaskManagementSystem.API.csproj|solutionrelative:taskmanagementsystem.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E799A6FE-735A-41CC-A74B-BDDC9BAA5B03}|TaskManagementSystem.Tests\\TaskManagementSystem.Tests.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.tests\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E799A6FE-735A-41CC-A74B-BDDC9BAA5B03}|TaskManagementSystem.Tests\\TaskManagementSystem.Tests.csproj|solutionrelative:taskmanagementsystem.tests\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42368635-CB00-46FD-927B-5C3E036825DA}|TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.infrastructure\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42368635-CB00-46FD-927B-5C3E036825DA}|TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj|solutionrelative:taskmanagementsystem.infrastructure\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42368635-CB00-46FD-927B-5C3E036825DA}|TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42368635-CB00-46FD-927B-5C3E036825DA}|TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj|solutionrelative:taskmanagementsystem.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D79C3B7F-B1A0-4E03-B8D2-87A9184059D8}|TaskManagementSystem.Core\\TaskManagementSystem.Core.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.core\\interfaces\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D79C3B7F-B1A0-4E03-B8D2-87A9184059D8}|TaskManagementSystem.Core\\TaskManagementSystem.Core.csproj|solutionrelative:taskmanagementsystem.core\\interfaces\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D79C3B7F-B1A0-4E03-B8D2-87A9184059D8}|TaskManagementSystem.Core\\TaskManagementSystem.Core.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.core\\interfaces\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D79C3B7F-B1A0-4E03-B8D2-87A9184059D8}|TaskManagementSystem.Core\\TaskManagementSystem.Core.csproj|solutionrelative:taskmanagementsystem.core\\interfaces\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D79C3B7F-B1A0-4E03-B8D2-87A9184059D8}|TaskManagementSystem.Core\\TaskManagementSystem.Core.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.core\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D79C3B7F-B1A0-4E03-B8D2-87A9184059D8}|TaskManagementSystem.Core\\TaskManagementSystem.Core.csproj|solutionrelative:taskmanagementsystem.core\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CD859F7-D92F-48DE-B345-4CAE15815A92}|TaskManagementSystem.Service\\TaskManagementSystem.Service.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.service\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CD859F7-D92F-48DE-B345-4CAE15815A92}|TaskManagementSystem.Service\\TaskManagementSystem.Service.csproj|solutionrelative:taskmanagementsystem.service\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42368635-CB00-46FD-927B-5C3E036825DA}|TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42368635-CB00-46FD-927B-5C3E036825DA}|TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj|solutionrelative:taskmanagementsystem.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D79C3B7F-B1A0-4E03-B8D2-87A9184059D8}|TaskManagementSystem.Core\\TaskManagementSystem.Core.csproj|e:\\depiassignments\\mvcusingapi\\taskmanagementsystem\\taskmanagementsystem.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D79C3B7F-B1A0-4E03-B8D2-87A9184059D8}|TaskManagementSystem.Core\\TaskManagementSystem.Core.csproj|solutionrelative:taskmanagementsystem.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TaskManagementSystem.API\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TaskManagementSystem.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-29T15:03:37.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TaskManagementSystem.Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-29T15:02:46.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\Program.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Program.cs",
+              "RelativeToolTip": "TaskManagementSystem.Web\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwCAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T14:50:28.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskApiService.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Services\\TaskApiService.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\Services\\TaskApiService.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Services\\TaskApiService.cs",
+              "RelativeToolTip": "TaskManagementSystem.Web\\Services\\TaskApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T14:45:10.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\Controllers\\TasksController.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "TaskManagementSystem.Web\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAADUAAAAAMjMzMzMvwLYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T14:45:41.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.API\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskManagementSystem.API\\appsettings.json",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.API\\appsettings.json",
+              "RelativeToolTip": "TaskManagementSystem.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-07T15:46:42.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Views\\Tasks\\Index.cshtml",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\Views\\Tasks\\Index.cshtml",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Views\\Tasks\\Index.cshtml",
+              "RelativeToolTip": "TaskManagementSystem.Web\\Views\\Tasks\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T14:46:31.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Views\\Tasks\\Details.cshtml",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\Views\\Tasks\\Details.cshtml",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Views\\Tasks\\Details.cshtml",
+              "RelativeToolTip": "TaskManagementSystem.Web\\Views\\Tasks\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T14:47:10.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\appsettings.json",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\appsettings.json",
+              "RelativeToolTip": "TaskManagementSystem.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-29T14:50:51.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Views\\Tasks\\Create.cshtml",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\Views\\Tasks\\Create.cshtml",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Views\\Tasks\\Create.cshtml",
+              "RelativeToolTip": "TaskManagementSystem.Web\\Views\\Tasks\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T14:47:43.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Views\\Tasks\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\Views\\Tasks\\Edit.cshtml",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Views\\Tasks\\Edit.cshtml",
+              "RelativeToolTip": "TaskManagementSystem.Web\\Views\\Tasks\\Edit.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T14:48:47.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Views\\Tasks\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\Views\\Tasks\\Delete.cshtml",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Views\\Tasks\\Delete.cshtml",
+              "RelativeToolTip": "TaskManagementSystem.Web\\Views\\Tasks\\Delete.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswDEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T14:49:57.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TaskManagementSystem.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAswC8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T14:51:31.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ITaskApiService.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Services\\ITaskApiService.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\Services\\ITaskApiService.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\Services\\ITaskApiService.cs",
+              "RelativeToolTip": "TaskManagementSystem.Web\\Services\\ITaskApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T14:44:27.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TaskManagementSystem.Web",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj",
+              "RelativeToolTip": "TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-29T14:43:54.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251107163725_InitialCreate.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Infrastructure\\Data\\Migrations\\20251107163725_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Infrastructure\\Data\\Migrations\\20251107163725_InitialCreate.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Infrastructure\\Data\\Migrations\\20251107163725_InitialCreate.cs",
+              "RelativeToolTip": "TaskManagementSystem.Infrastructure\\Data\\Migrations\\20251107163725_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T16:37:26.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TaskRepositoryTests.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Tests\\Repositories\\TaskRepositoryTests.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Tests\\Repositories\\TaskRepositoryTests.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Tests\\Repositories\\TaskRepositoryTests.cs",
+              "RelativeToolTip": "TaskManagementSystem.Tests\\Repositories\\TaskRepositoryTests.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAcwJAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:47:26.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.API\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.API\\Program.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.API\\Program.cs",
+              "RelativeToolTip": "TaskManagementSystem.API\\Program.cs",
+              "ViewState": "AgIAABAAAAAAMzMzMzMLwDAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:46:21.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Service\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Service\\Services\\TaskService.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Service\\Services\\TaskService.cs",
+              "RelativeToolTip": "TaskManagementSystem.Service\\Services\\TaskService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAcwF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:49:00.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TaskManagementSystem.Infrastructure.csproj",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj",
+              "RelativeToolTip": "TaskManagementSystem.Infrastructure\\TaskManagementSystem.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-07T15:42:11.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TaskManagementSystem.Service.csproj",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Service\\TaskManagementSystem.Service.csproj",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Service\\TaskManagementSystem.Service.csproj",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Service\\TaskManagementSystem.Service.csproj",
+              "RelativeToolTip": "TaskManagementSystem.Service\\TaskManagementSystem.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-07T15:44:24.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.API\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.API\\Controllers\\TasksController.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.API\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "TaskManagementSystem.API\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAcwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:46:01.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Infrastructure\\Repositories\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Infrastructure\\Repositories\\TaskRepository.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Infrastructure\\Repositories\\TaskRepository.cs",
+              "RelativeToolTip": "TaskManagementSystem.Infrastructure\\Repositories\\TaskRepository.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAcwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:43:15.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TaskManagementSystem.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:42:32.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Tests\\Class1.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Tests\\Class1.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Tests\\Class1.cs",
+              "RelativeToolTip": "TaskManagementSystem.Tests\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:39:58.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Core\\Interfaces\\ITaskService.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Core\\Interfaces\\ITaskService.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Core\\Interfaces\\ITaskService.cs",
+              "RelativeToolTip": "TaskManagementSystem.Core\\Interfaces\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:41:50.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Core\\Interfaces\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Core\\Interfaces\\ITaskRepository.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Core\\Interfaces\\ITaskRepository.cs",
+              "RelativeToolTip": "TaskManagementSystem.Core\\Interfaces\\ITaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:41:12.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Core\\Entities\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Core\\Entities\\TaskItem.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Core\\Entities\\TaskItem.cs",
+              "RelativeToolTip": "TaskManagementSystem.Core\\Entities\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:40:38.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Service\\Class1.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Service\\Class1.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Service\\Class1.cs",
+              "RelativeToolTip": "TaskManagementSystem.Service\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:39:31.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Infrastructure\\Class1.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "TaskManagementSystem.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:38:40Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Core\\Class1.cs",
+              "RelativeDocumentMoniker": "TaskManagementSystem.Core\\Class1.cs",
+              "ToolTip": "E:\\DEPIAssignments\\MvcUsingApi\\TaskManagementSystem\\TaskManagementSystem.Core\\Class1.cs",
+              "RelativeToolTip": "TaskManagementSystem.Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T15:37:28.744Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

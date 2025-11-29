@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "TaskManagementSystem.API\\TaskManagementSystem.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TaskManagementSystem.Web\\TaskManagementSystem.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
